@@ -1,0 +1,34 @@
+footer.flex {
+  justify-content: space-between;
+  padding-bottom: 2rem;
+}
+
+footer.flex ul.flex {
+  gap: 1rem;
+}
+
+footer.flex ul.flex a{
+  color: var(--subtitle);
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+footer.flex ul.flex a:hover{
+  color: var(--blue);
+  font-size: 1rem;
+  transition: 0.3s;
+  font-weight: 500;
+}
+footer.flex p{
+  color: var(--subtitle);
+}
+
+
+@media(max-width:800px){
+
+  footer.flex{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.6rem;
+  }
+}

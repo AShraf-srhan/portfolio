@@ -1,0 +1,89 @@
+/* about section 
+===================
+table of content
+===================
+1.left section
+2. Right section ==> animation 
+ */
+
+
+section.hero {
+  margin-top: -5rem;
+
+}
+
+/*
+====================
+1-left-section
+=================
+*/
+section .left-section {
+  flex-grow: 1;
+}
+
+section.hero .parent-avatar {
+  align-items: end;
+  gap: 0.3rem;
+  min-height: 88px;
+}
+
+section.hero .avatar {
+  width: 88px;
+  border-radius: 150px;
+  border: 1px solid rgb(139, 92, 3);
+  padding: 1px;
+  margin-right: 0.6rem;
+  box-shadow: 2px 2px 40px rgb(193, 190, 190) inset;
+}
+
+section.hero .icon-checkmark-outline {
+  color: var(--blue);
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+  margin-left: -0.8rem;
+}
+
+section.hero h1.title {
+  font-size: 2.25rem;
+  line-height: 3rem;
+  margin: 24px 0;
+  color: var(--title);
+}
+
+section.hero p.sub-title {
+  color: var(--subtitle);
+  font-size: 0.9rem;
+  line-height: 1.7rem;
+  margin-bottom: 32px;
+}
+
+section.hero .social-icons, a {
+  font-size: 1.3rem;
+  gap: 1.5rem;
+  color: var(--subtitle);
+}
+
+section.hero .social-icons .icon:hover {
+  font-size: 1.36rem;
+  color: var(--icon-hover);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/*
+====================
+1-right section => animation
+=================
+*/
+
+section.hero .animation {
+  width: 100%;
+  margin: 0 auto;
+  translate: 100px 55px;
+}
+
+@media(max-width:1200px) {
+  section.hero .animation {
+    display: none;
+  }
+}
